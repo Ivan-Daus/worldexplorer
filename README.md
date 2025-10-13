@@ -19,18 +19,18 @@ Aplicación web para explorar países, ver información detallada, conversión d
 
 ## Instrucciones de uso 
 
-- La aplicación puede visualizarse como una aplicacion de escritorio como en un dispositivo movil.
-- La aplicación tiene cuatro filtros, por region, idioma, pais, población.
-- Alado de los filtros contiene un selector de moneda donde tiene los códigos de moneda lo cual 
-    cuando se haga la conversion de moneda se hara en la moneda que seleccionaste por default esta en USD.
-- Al seleccionar un pais se abrira un modal con información detallada, en el conversor de moneda recoerdemos que la moneda esta
-    por default en USD pero si prefieres otra conversion diferente deberas ir al selector de moneda y seleccionar la moneda de tu preferencia, 
-    y un mapa de la ubicación del país.
-- debajo de la sección de los paises podemos ver dos secciones con graficas de la distribución de paises, otra con los 10 paises mas poblados.
+- La aplicación puede visualizarse como una aplicación de escritorio como en un dispositivo móvil.
+-La aplicación tiene cuatro filtros, por región, idioma, país, población.
+- Alado de los filtros contiene un selector de moneda donde tiene los códigos de moneda lo cual cuando 
+    se haga la conversión de     moneda  se hará en la moneda que seleccionaste por default está en USD.
+- Al seleccionar un país se abrirá un modal con información detallada, en el conversor de moneda recordemos que la moneda esta
+    por default en USD pero si prefieres otra conversión diferente deberá ir al selector de moneda y seleccionar la moneda de tu preferencia, y un mapa de la ubicación del país.
+
+-debajo de la sección de los países podemos ver dos secciones con graficas de la distribución de países, otra con los 10 países más poblados.
 
 ## Decisiones técnicas 
-- Se realizo un archivo por compoente para tener un mejor mantenimiento.
-- En el caso de de la api  FXRatesAPI se hizo del lado del back-end para porque la api bloquea las solictudes del front-end.
+- Se realizo un archivo por componente para tener un mejor mantenimiento.
+- En el caso del api FXRatesAPI se hizo del lado del back-end para porque el api bloquea las solicitudes del front-end.
 
 ## Mejoras 
-- Mas personalizables los componentes
+- Más personalizables los componentes
