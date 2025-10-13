@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Combobox } from "@headlessui/react";
 
 export default function FiltroNombre({ datosPais, setPaisSeleccionado }) {
+    //console.log("datos para el select", datosPais );
+    
     const [query, setQuery] = useState("");
     const [selected, setSelected] = useState(null);
 

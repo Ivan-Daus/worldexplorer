@@ -70,7 +70,8 @@ const fetchPaisDetalle = async (nombrePais) => {
   } else if (ordenPoblacion === "desc") {
     paisesFiltrados.sort((a, b) => b.population - a.population);
   }
-  console.log("paise seleccionado: " , paisesFiltrados);
+  
+  console.log("pais seleccionado: " , paisesFiltrados);
 
   return (
     <>
@@ -101,7 +102,7 @@ const fetchPaisDetalle = async (nombrePais) => {
           <GraficaPaisesPoblacion className="" datos={datos} />
         </div>
       </div>
-        
+      
       {/* #######  MODAL  ###################################################################################33 */}
       <ModalPais isOpen={isModalOpen} onClose={() => setIsModalOpen(false)}
         pais={paisModal}

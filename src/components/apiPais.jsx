@@ -1,12 +1,14 @@
+import React from "react"
 import { useState, useEffect } from "react";
 import { Dialog } from "@headlessui/react";
 
 
 export default function InfoPais({ datosPais = [], paisSeleccionado,onCardClick }) {
-    // Mostrar todos los datos si no hay selección
-    console.log("##################################################################")
+    console.log("###### Componente de info pais  ############################################################")
     console.log(datosPais)
     console.log(paisSeleccionado)
+    console.log("##################################################################")
+
 
     const mostrarDatos = paisSeleccionado ? [paisSeleccionado] : datosPais;
     

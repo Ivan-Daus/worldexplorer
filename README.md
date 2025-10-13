@@ -1,16 +1,36 @@
-# React + Vite
+#####  Documentación  ######
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# World Explorer
+Aplicación web para explorar países, ver información detallada, conversión de moneda.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Visualizar información de países (bandera, población, región, capital, idiomas, moneda, etc.).
+- Conversión de moneda de la moneda local a USD u otras seleccionadas.
+- Gráficas de distribución de países por región.
+- Gráficas de los 10 países más poblados.
+- Filtros por región, idioma, nombre y moneda.
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, Vite, TailwindCSS, Chart.js, @headlessui/react  
+- **Backend:** Node.js, Express, node-fetch, cors  
+- **Pruebas:** Vitest, Testing Library (React)  
 
-## Expanding the ESLint configuration
+## Instrucciones de uso 
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- La aplicación puede visualizarse como una aplicacion de escritorio como en un dispositivo movil.
+- La aplicación tiene cuatro filtros, por region, idioma, pais, población.
+- Alado de los filtros contiene un selector de moneda donde tiene los códigos de moneda lo cual 
+    cuando se haga la conversion de moneda se hara en la moneda que seleccionaste por default esta en USD.
+- Al seleccionar un pais se abrira un modal con información detallada, en el conversor de moneda recoerdemos que la moneda esta
+    por default en USD pero si prefieres otra conversion diferente deberas ir al selector de moneda y seleccionar la moneda de tu preferencia, 
+    y un mapa de la ubicación del país.
+- debajo de la sección de los paises podemos ver dos secciones con graficas de la distribución de paises, otra con los 10 paises mas poblados.
+
+## Decisiones técnicas 
+- Se realizo un archivo por compoente para tener un mejor mantenimiento.
+- En el caso de de la api  FXRatesAPI se hizo del lado del back-end para porque la api bloquea las solictudes del front-end.
+
+## Mejoras 
+- Mas personalizables los componentes
